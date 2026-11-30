@@ -1,0 +1,1301 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hari Nivas Men's PG & Hostel | Ayyappa Society, Madhapur, Hyderabad</title>
+  <meta name="description" content="Hari Nivas Men's PG & Hostel in Ayyappa Society, Madhapur, Hyderabad. Homely stay with 24/7 power backup, lunch ready for packing from 8:00 AM (Mon-Sat), 3-time South Indian meals & high-speed Wi-Fi." />
+
+  <!-- Google Fonts: Outfit & DM Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            emeraldDeep: '#0F3D3E',
+            emeraldDark: '#092324',
+            emeraldLight: '#185355',
+            terracotta: '#D97706',
+            terracottaHover: '#B45309',
+            goldAccent: '#FACC15',
+            ivoryBg: '#FAF8F5',
+            sandSoft: '#F3EFE8',
+            warmBorder: '#E5DFD5',
+          },
+          fontFamily: {
+            sans: ['DM Sans', 'sans-serif'],
+            display: ['Outfit', 'sans-serif'],
+          },
+          boxShadow: {
+            'soft': '0 12px 32px -12px rgba(15, 61, 62, 0.10)',
+            'card': '0 4px 18px -2px rgba(15, 61, 62, 0.06)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #FAF8F5;
+      color: #1E2424;
+      overflow-x: hidden;
+    }
+    .warm-card {
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+    .warm-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 16px 32px -12px rgba(15, 61, 62, 0.13);
+      border-color: rgba(217, 119, 6, 0.45);
+    }
+    .nav-item.active {
+      background-color: rgba(250, 204, 21, 0.14);
+      color: #FACC15;
+      border-color: rgba(250, 204, 21, 0.35);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-terracotta selection:text-white">
+
+  <!-- MOBILE / TABLET TOP STICKY BAR (Hidden on lg+ where left sticky sidebar is visible) -->
+  <header class="lg:hidden sticky top-0 z-40 bg-black text-white border-b border-white/15 px-4 py-2.5 flex items-center justify-between">
+    <a href="#overview" class="flex items-center gap-3">
+      <!-- Compact Emblem Version of Uploaded Hari Nivas Logo -->
+      <div class="w-12 h-11 rounded-xl bg-black border border-yellow-400/35 p-1 flex items-center justify-center shrink-0">
+    <img 
+        src="logo.jpeg"
+        alt="Hari Nivas Men's PG & Hostel Logo"
+        class="w-full h-full object-contain rounded-lg"
+    />
+</div>
+      </div>
+      <div>
+        <span class="font-display font-extrabold text-base text-yellow-400 tracking-tight block leading-none">HARI NIVAS</span>
+        <span class="text-[11px] text-neutral-300 font-medium">Men's PG & Hostel • Madhapur</span>
+      </div>
+    </a>
+
+    <div class="flex items-center gap-2">
+      <a href="tel:09992377758" class="p-2.5 rounded-xl bg-white/10 text-yellow-400 hover:bg-white/20 transition" aria-label="Call Hari Nivas">
+        <i data-lucide="phone" class="w-4 h-4"></i>
+      </a>
+      <button type="button" onclick="openLeftDrawer()" class="px-3 py-2 rounded-xl bg-yellow-400 text-black font-bold text-xs flex items-center gap-1.5 cursor-pointer" aria-label="Open Left Navigation Menu">
+        <i data-lucide="menu" class="w-4 h-4"></i>
+        <span>Menu</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- MOBILE LEFT SLIDE-OUT DRAWER BACKDROP -->
+  <div id="leftDrawerBackdrop" onclick="closeLeftDrawer()" class="fixed inset-0 z-50 bg-black/65 backdrop-blur-xs hidden lg:hidden transition-opacity duration-300 opacity-0"></div>
+
+  <!-- LEFT-SIDE STICKY NAVIGATION SIDEBAR (Fixed on Desktop lg+, Slide-in from Left on Mobile) -->
+  <aside id="leftSidebar" aria-label="Primary Left Navigation" class="fixed inset-y-0 left-0 z-50 w-72 bg-emeraldDark text-white border-r border-emeraldLight/40 flex flex-col justify-between transform -translate-x-full lg:translate-x-0 transition-transform duration-300 ease-out shadow-2xl lg:shadow-none overflow-y-auto">
+    <div>
+      <!-- Uploaded Logo Emblem Card (Matches User's Exact Black/Yellow/Tilak/Lotus/Telugu Hari Nivas Logo) -->
+      <div class="p-4 bg-black border-b border-white/15 relative">
+        <button type="button" onclick="closeLeftDrawer()" class="lg:hidden absolute top-3 right-3 p-1.5 rounded-lg bg-white/15 text-white hover:bg-terracotta transition cursor-pointer" aria-label="Close Sidebar">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+
+        <a href="#overview" onclick="closeLeftDrawer()" class="block mx-auto max-w-[225px]">
+           
+<!-- <div class="w-16 h-16 rounded-s bg-black border border-yellow-400/50 flex items-center justify-center shrink-0 overflow-hidden">
+    <img
+        src="logo.jpeg"
+        alt="Hari Nivas Men's PG & Hostel Logo"
+        class="w-full h-full object-cover object-left"
+    /> -->
+    <div class=" border border-amber-500/40 rounded-lg p-2.5 mb-3 flex items-center justify-center shadow-sm group-hover:border-amber-500/80 transition-colors">
+          <img src="logo.jpeg" alt="Hari Nivas Men's PG &amp; Hostel" width="160" height="84" onerror="this.parentElement.style.display='none'" class="h-24 w-auto object-contain rounded">
+        </div>
+</div>
+
+</div>
+        </a>
+      </div>
+
+      <!-- Sticky Left Menu Links -->
+      <nav class="p-4 space-y-1.5">
+        <a href="#overview" onclick="closeLeftDrawer()" data-nav="overview" class="nav-item active flex items-center gap-3 px-4 py-3 rounded-2xl border border-transparent text-sm font-semibold text-emerald-100 hover:bg-white/10 hover:text-yellow-300 transition">
+          <i data-lucide="home" class="w-4 h-4 shrink-0 text-yellow-400"></i>
+          <span>Overview</span>
+        </a>
+        <a href="#rooms" onclick="closeLeftDrawer()" data-nav="rooms" class="nav-item flex items-center gap-3 px-4 py-3 rounded-2xl border border-transparent text-sm font-semibold text-emerald-100 hover:bg-white/10 hover:text-yellow-300 transition">
+          <i data-lucide="bed-double" class="w-4 h-4 shrink-0 text-yellow-400"></i>
+          <span>Rooms &amp; Tariff</span>
+        </a>
+        <a href="#amenities" onclick="closeLeftDrawer()" data-nav="amenities" class="nav-item flex items-center gap-3 px-4 py-3 rounded-2xl border border-transparent text-sm font-semibold text-emerald-100 hover:bg-white/10 hover:text-yellow-300 transition">
+          <i data-lucide="zap" class="w-4 h-4 shrink-0 text-yellow-400"></i>
+          <span>Amenities &amp; Power</span>
+        </a>
+        <a href="#food-menu" onclick="closeLeftDrawer()" data-nav="food-menu" class="nav-item flex items-center gap-3 px-4 py-3 rounded-2xl border border-transparent text-sm font-semibold text-emerald-100 hover:bg-white/10 hover:text-yellow-300 transition">
+          <i data-lucide="utensils" class="w-4 h-4 shrink-0 text-yellow-400"></i>
+          <span>Weekly Food Menu</span>
+        </a>
+        <a href="#landmarks" onclick="closeLeftDrawer()" data-nav="landmarks" class="nav-item flex items-center gap-3 px-4 py-3 rounded-2xl border border-transparent text-sm font-semibold text-emerald-100 hover:bg-white/10 hover:text-yellow-300 transition">
+          <i data-lucide="compass" class="w-4 h-4 shrink-0 text-yellow-400"></i>
+          <span>Around Us</span>
+        </a>
+        <a href="#faqs" onclick="closeLeftDrawer()" data-nav="faqs" class="nav-item flex items-center gap-3 px-4 py-3 rounded-2xl border border-transparent text-sm font-semibold text-emerald-100 hover:bg-white/10 hover:text-yellow-300 transition">
+          <i data-lucide="help-circle" class="w-4 h-4 shrink-0 text-yellow-400"></i>
+          <span>Deposit &amp; FAQs</span>
+        </a>
+        <a href="#contact-us" onclick="closeLeftDrawer()" data-nav="contact-us" class="nav-item flex items-center gap-3 px-4 py-3 rounded-2xl border border-transparent text-sm font-semibold text-emerald-100 hover:bg-white/10 hover:text-yellow-300 transition">
+          <i data-lucide="map-pin" class="w-4 h-4 shrink-0 text-yellow-400"></i>
+          <span>Contact Us</span>
+        </a>
+      </nav>
+    </div>
+
+    <!-- Bottom Quick Contact Buttons inside Left Sticky Sidebar -->
+    <div class="p-4 border-t border-white/10 bg-emeraldDeep/70">
+      <div class="grid grid-cols-2 gap-2">
+        <a href="tel:09992377758" class="py-2.5 px-3 rounded-xl bg-white/10 hover:bg-white/20 text-white font-bold text-xs flex items-center justify-center gap-1.5 transition">
+          <i data-lucide="phone-call" class="w-3.5 h-3.5 text-yellow-400"></i>
+          <span>Call Us</span>
+        </a>
+        <a href="https://wa.me/919992377758?text=Hi%20Hari%20Nivas%20Men's%20PG,%20I%20would%20like%20to%20enquire%20about%20room%20availability." target="_blank" rel="noopener noreferrer" class="py-2.5 px-3 rounded-xl bg-[#16A34A] hover:bg-[#15803D] text-white font-bold text-xs flex items-center justify-center gap-1.5 transition">
+          <i data-lucide="message-circle" class="w-3.5 h-3.5"></i>
+          <span>WhatsApp</span>
+        </a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- MAIN CONTENT WRAPPER (Offset by lg:pl-72 to sit beside the Left Sticky Menu) -->
+  <div class="lg:pl-72 flex flex-col min-h-screen">
+
+    <!-- Top Neighborhood Info Strip -->
+    <div class="bg-emeraldDeep text-ivoryBg text-xs sm:text-sm py-2.5 px-4 sm:px-8 border-b border-emeraldLight/50">
+      <div class="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-2">
+        <div class="flex flex-wrap items-center gap-3 sm:gap-5">
+          <span class="inline-flex items-center gap-1.5 font-medium text-yellow-300">
+            <i data-lucide="zap" class="w-4 h-4 text-yellow-400"></i>
+            24/7 Power Backup
+          </span>
+          <span class="hidden sm:inline text-white/30">•</span>
+          <span class="inline-flex items-center gap-1.5 font-medium text-emerald-100">
+            <i data-lucide="briefcase" class="w-4 h-4 text-yellow-400"></i>
+            Lunch is ready for packing from 8:00 AM (Mon–Sat)
+          </span>
+        </div>
+        <a href="tel:09992377758" class="font-semibold text-white hover:text-yellow-300 transition inline-flex items-center gap-1.5">
+          <i data-lucide="phone" class="w-3.5 h-3.5 text-yellow-400"></i>
+          <span>09992377758</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- HERO / OVERVIEW SECTION -->
+    <section id="overview" class="py-12 sm:py-16 px-4 sm:px-8 bg-gradient-to-b from-sandSoft/70 via-ivoryBg to-ivoryBg border-b border-warmBorder">
+      <div class="max-w-6xl mx-auto">
+        <div class="max-w-3xl">
+          <p class="text-xs sm:text-sm font-bold uppercase tracking-widest text-terracotta mb-2">
+            Ayyappa Society Main Road • Madhapur, Hyderabad
+          </p>
+          <h1 class="font-display font-extrabold text-3xl sm:text-5xl text-emeraldDeep tracking-tight leading-[1.15]">
+            Homely, Comfortable Stay for Men in <span class="text-terracotta">Madhapur</span>
+          </h1>
+          <p class="mt-4 text-slate-700 text-base sm:text-lg leading-relaxed">
+            Welcome to <strong>Hari Nivas Men's PG &amp; Hostel</strong>—a clean, peaceful place to live just minutes from HITEC City and Madhapur Metro stations. Whether you work in IT or are studying nearby, we take care of daily meals, power backup, and housekeeping so you can feel right at home.
+          </p>
+
+          <!-- Direct Human Contact Actions (Call & WhatsApp only — no "Book Visit" buttons) -->
+          <div class="mt-7 flex flex-wrap items-center gap-3.5">
+            <a href="tel:09992377758" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-2xl bg-emeraldDeep hover:bg-emeraldDark text-white font-bold text-sm sm:text-base shadow-soft transition">
+              <i data-lucide="phone-call" class="w-4 h-4 text-yellow-400"></i>
+              <span>Call 09992377758</span>
+            </a>
+            <a href="https://wa.me/919992377758?text=Hi%20Hari%20Nivas%20Men's%20PG,%20I%20would%20like%20to%20check%20room%20availability%20and%20rent." target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-2xl bg-[#16A34A] hover:bg-[#15803D] text-white font-bold text-sm sm:text-base shadow-soft transition">
+              <i data-lucide="message-circle" class="w-4 h-4"></i>
+              <span>Message on WhatsApp</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Everyday Essentials Summary Strip -->
+        <div class="mt-10 grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4">
+          <div class="rounded-2xl bg-white border border-warmBorder p-4 sm:p-5 shadow-card flex items-start gap-3.5">
+            <div class="w-10 h-10 rounded-xl bg-amber-100 text-terracotta flex items-center justify-center shrink-0 mt-0.5">
+              <i data-lucide="zap" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <h2 class="font-display font-bold text-sm sm:text-base text-emeraldDeep">24/7 Power Backup</h2>
+              <p class="text-xs text-slate-600 mt-0.5 leading-relaxed">Uninterrupted power for Wi-Fi, lights, fans, and work-from-home setups.</p>
+            </div>
+          </div>
+
+          <div class="rounded-2xl bg-white border border-warmBorder p-4 sm:p-5 shadow-card flex items-start gap-3.5">
+            <div class="w-10 h-10 rounded-xl bg-emeraldDeep/10 text-emeraldDeep flex items-center justify-center shrink-0 mt-0.5">
+              <i data-lucide="briefcase" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <h2 class="font-display font-bold text-sm sm:text-base text-emeraldDeep">Lunch Ready by 8:00 AM</h2>
+              <p class="text-xs text-slate-600 mt-0.5 leading-relaxed">Lunch is ready for packing from 8:00 AM (Mon–Sat) for early office goers.</p>
+            </div>
+          </div>
+
+          <div class="rounded-2xl bg-white border border-warmBorder p-4 sm:p-5 shadow-card flex items-start gap-3.5">
+            <div class="w-10 h-10 rounded-xl bg-amber-100 text-terracotta flex items-center justify-center shrink-0 mt-0.5">
+              <i data-lucide="wifi" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <h2 class="font-display font-bold text-sm sm:text-base text-emeraldDeep">High-Speed Wi-Fi</h2>
+              <p class="text-xs text-slate-600 mt-0.5 leading-relaxed">Reliable fiber internet across every floor for work and streaming.</p>
+            </div>
+          </div>
+
+          <div class="rounded-2xl bg-white border border-warmBorder p-4 sm:p-5 shadow-card flex items-start gap-3.5">
+            <div class="w-10 h-10 rounded-xl bg-emeraldDeep/10 text-emeraldDeep flex items-center justify-center shrink-0 mt-0.5">
+              <i data-lucide="utensils" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <h2 class="font-display font-bold text-sm sm:text-base text-emeraldDeep">3-Time Homely Food</h2>
+              <p class="text-xs text-slate-600 mt-0.5 leading-relaxed">Freshly prepared South Indian breakfast, lunch, and dinner every day.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ROOMS & TARIFF SECTION -->
+    <section id="rooms" class="py-14 sm:py-18 px-4 sm:px-8 bg-white border-b border-warmBorder">
+      <div class="max-w-6xl mx-auto">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-6">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-terracotta">Accommodation &amp; Rent</span>
+            <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-emeraldDeep mt-1">Rooms &amp; Monthly Tariff</h2>
+            <p class="text-slate-600 text-sm sm:text-base mt-2 max-w-2xl">
+              We offer 1, 2, 3, and 4-sharing rooms in both AC and Non-AC options. Every stay includes 3-time homely meals, <strong>lunch ready for packing from 8:00 AM (Mon–Sat)</strong>, and <strong>24/7 power backup</strong>.
+            </p>
+          </div>
+
+          <!-- Tariff Plan Switcher -->
+          <div class="inline-flex p-1.5 rounded-2xl bg-ivoryBg border border-warmBorder self-start md:self-auto">
+            <button type="button" data-plan="non-ac" class="plan-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-emeraldDeep text-white shadow transition cursor-pointer">
+              Non-AC Monthly
+            </button>
+            <button type="button" data-plan="ac" class="plan-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold text-slate-600 hover:text-emeraldDeep transition cursor-pointer">
+              AC Monthly
+            </button>
+            <button type="button" data-plan="daily" class="plan-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold text-slate-600 hover:text-emeraldDeep transition cursor-pointer">
+              Daily Stay
+            </button>
+          </div>
+        </div>
+
+        <!-- Requested Room Images Note -->
+        <div class="mb-4 rounded-2xl bg-sandSoft border border-warmBorder px-4 py-3.5 flex items-start gap-3 text-xs sm:text-sm text-slate-700">
+          <i data-lucide="info" class="w-4 h-4 text-terracotta shrink-0 mt-0.5"></i>
+          <p>
+            <strong class="text-emeraldDeep">Note on Room Images:</strong> The room photos shown below are representative of our 1, 2, 3, and 4-sharing rooms at Hari Nivas Men's PG &amp; Hostel. Actual room layout, bed arrangement, and window orientation may vary slightly depending on the floor and available bed—feel free to drop by in person or message us on WhatsApp to see currently vacant rooms.
+          </p>
+        </div>
+
+        <!-- Deposit & AC Electricity Charges Note -->
+        <div class="mb-8 rounded-2xl bg-emeraldDeep/5 border border-emeraldDeep/20 px-4 py-4 grid grid-cols-1 md:grid-cols-2 gap-3.5 text-xs sm:text-sm text-slate-700">
+          <div class="flex items-start gap-2.5">
+            <i data-lucide="wallet" class="w-4 h-4 text-emeraldDeep shrink-0 mt-0.5"></i>
+            <div>
+              <strong class="text-emeraldDeep block">Non-AC Room Deposit &amp; Refund</strong>
+              <span>Deposit is <strong>₹4,000</strong> and refundable amount is <strong>₹3,000</strong> (refundable only when vacating).</span>
+            </div>
+          </div>
+          <div class="flex items-start gap-2.5">
+            <i data-lucide="zap" class="w-4 h-4 text-terracotta shrink-0 mt-0.5"></i>
+            <div>
+              <strong class="text-emeraldDeep block">AC Room Deposit, Refund &amp; Electricity</strong>
+              <span>Deposit is <strong>₹5,000</strong> and refundable amount is <strong>₹3,500</strong> (refundable only when vacating), plus <strong>extra electricity charges</strong> apply for AC rooms.</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Room Cards Grid -->
+        <div id="roomsGrid" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <!-- Populated dynamically via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- AMENITIES SECTION -->
+    <section id="amenities" class="py-14 sm:py-18 px-4 sm:px-8 bg-ivoryBg border-b border-warmBorder">
+      <div class="max-w-6xl mx-auto">
+        <div class="max-w-2xl mb-10">
+          <span class="text-xs font-bold uppercase tracking-widest text-terracotta">Everyday Comforts</span>
+          <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-emeraldDeep mt-1">Facilities &amp; Amenities</h2>
+          <p class="text-slate-600 text-sm sm:text-base mt-2">
+            Everything is arranged so you don't have to worry about cooking, power cuts, laundry, or daily cleaning after a long day at work.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5 mb-6">
+          <!-- Highlight Card 1: Lunch ready for packing from 8:00 AM -->
+          <div class="warm-card rounded-3xl p-6 sm:p-7 bg-emeraldDeep text-white border border-emeraldLight">
+            <div class="flex items-center gap-3 mb-4">
+              <div class="w-11 h-11 rounded-2xl bg-yellow-400/20 border border-yellow-400/30 text-yellow-300 flex items-center justify-center shrink-0">
+                <i data-lucide="briefcase" class="w-5 h-5"></i>
+              </div>
+              <span class="text-xs font-bold uppercase tracking-wider text-yellow-300">Monday – Saturday</span>
+            </div>
+            <h3 class="font-display font-bold text-xl text-white">Lunch is ready for packing from 8:00 AM</h3>
+            <p class="text-emerald-100 text-sm mt-2 leading-relaxed">
+              If you leave early for HITEC City, Gachibowli, or Financial District, hot freshly cooked lunch is ready for packing from <strong class="text-yellow-300">8:00 AM (Mon–Sat)</strong>—so you can carry a healthy home-style meal to your office without rushing.
+            </p>
+          </div>
+
+          <!-- Highlight Card 2: 24/7 Power Backup -->
+          <div class="warm-card rounded-3xl p-6 sm:p-7 bg-white border border-warmBorder">
+            <div class="flex items-center gap-3 mb-4">
+              <div class="w-11 h-11 rounded-2xl bg-amber-100 text-terracotta flex items-center justify-center shrink-0">
+                <i data-lucide="zap" class="w-5 h-5"></i>
+              </div>
+              <span class="text-xs font-bold uppercase tracking-wider text-terracotta">Zero Interruption</span>
+            </div>
+            <h3 class="font-display font-bold text-xl text-emeraldDeep">24/7 Full Power Backup</h3>
+            <p class="text-slate-600 text-sm mt-2 leading-relaxed">
+              Reliable backup power ensures lights, ceiling fans, charging points, and floor Wi-Fi routers stay on round the clock, even during unexpected neighborhood power cuts.
+            </p>
+          </div>
+        </div>
+
+        <!-- Secondary Amenities List -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div class="warm-card rounded-2xl p-5 bg-white border border-warmBorder">
+            <i data-lucide="wifi" class="w-5 h-5 text-emeraldDeep mb-3"></i>
+            <h3 class="font-display font-bold text-base text-emeraldDeep">High-Speed Fiber Wi-Fi</h3>
+            <p class="text-slate-600 text-xs mt-1 leading-relaxed">Dedicated routers on each floor for smooth video calls and browsing.</p>
+          </div>
+
+          <div class="warm-card rounded-2xl p-5 bg-white border border-warmBorder">
+            <i data-lucide="droplets" class="w-5 h-5 text-terracotta mb-3"></i>
+            <h3 class="font-display font-bold text-base text-emeraldDeep">24/7 Hot &amp; RO Water</h3>
+            <p class="text-slate-600 text-xs mt-1 leading-relaxed">Geyser hot water in attached bathrooms plus purified RO drinking water.</p>
+          </div>
+
+          <div class="warm-card rounded-2xl p-5 bg-white border border-warmBorder">
+            <i data-lucide="washing-machine" class="w-5 h-5 text-emeraldDeep mb-3"></i>
+            <h3 class="font-display font-bold text-base text-emeraldDeep">Washing Machines</h3>
+            <p class="text-slate-600 text-xs mt-1 leading-relaxed">Automatic washing machines available with open terrace drying space.</p>
+          </div>
+
+          <div class="warm-card rounded-2xl p-5 bg-white border border-warmBorder">
+            <i data-lucide="shield-check" class="w-5 h-5 text-terracotta mb-3"></i>
+            <h3 class="font-display font-bold text-base text-emeraldDeep">CCTV &amp; Bike Parking</h3>
+            <p class="text-slate-600 text-xs mt-1 leading-relaxed">24/7 corridor &amp; entrance CCTV cameras with dedicated two-wheeler parking.</p>
+          </div>
+
+          <div class="warm-card rounded-2xl p-5 bg-white border border-warmBorder">
+            <i data-lucide="sparkles" class="w-5 h-5 text-emeraldDeep mb-3"></i>
+            <h3 class="font-display font-bold text-base text-emeraldDeep">Regular Housekeeping</h3>
+            <p class="text-slate-600 text-xs mt-1 leading-relaxed">Consistent cleaning of bedrooms, attached washrooms, and common areas.</p>
+          </div>
+
+          <div class="warm-card rounded-2xl p-5 bg-white border border-warmBorder">
+            <i data-lucide="lock" class="w-5 h-5 text-terracotta mb-3"></i>
+            <h3 class="font-display font-bold text-base text-emeraldDeep">Personal Wardrobes</h3>
+            <p class="text-slate-600 text-xs mt-1 leading-relaxed">Individual lockable wooden cupboards, cots, and comfortable mattresses.</p>
+          </div>
+
+          <div class="warm-card rounded-2xl p-5 bg-white border border-warmBorder">
+            <i data-lucide="arrow-up-down" class="w-5 h-5 text-emeraldDeep mb-3"></i>
+            <h3 class="font-display font-bold text-base text-emeraldDeep">Lift Access</h3>
+            <p class="text-slate-600 text-xs mt-1 leading-relaxed">Convenient elevator access across all floors of the building.</p>
+          </div>
+
+          <div class="warm-card rounded-2xl p-5 bg-white border border-warmBorder">
+            <i data-lucide="utensils-crossed" class="w-5 h-5 text-terracotta mb-3"></i>
+            <h3 class="font-display font-bold text-base text-emeraldDeep">Clean Dining Hall</h3>
+            <p class="text-slate-600 text-xs mt-1 leading-relaxed">Hygienic kitchen and seating area serving fresh Andhra &amp; Telangana food.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WEEKLY FOOD MENU SECTION (FULL WEEK ONLY) -->
+    <section id="food-menu" class="py-14 sm:py-18 px-4 sm:px-8 bg-white border-b border-warmBorder">
+      <div class="max-w-6xl mx-auto">
+        <div class="mb-8">
+          <span class="text-xs font-bold uppercase tracking-widest text-terracotta">Homely South Indian Kitchen</span>
+          <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-emeraldDeep mt-1">Full Week Food Menu</h2>
+          <p class="text-slate-600 text-sm sm:text-base mt-2 max-w-3xl">
+            Freshly cooked meals served hot in our dining hall all 7 days of the week—and <strong class="text-emeraldDeep">lunch is ready for packing from 8:00 AM (Mon–Sat)</strong> for residents heading to work.
+          </p>
+        </div>
+
+        <!-- Dining & Packing Timings Bar -->
+        <div class="rounded-3xl bg-emeraldDeep text-white p-5 sm:p-6 mb-8 border border-emeraldLight">
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs sm:text-sm">
+            <div class="rounded-2xl bg-white/10 border border-white/15 px-4 py-3">
+              <span class="text-yellow-300 font-bold block">Breakfast Timing</span>
+              <span class="text-white font-semibold text-base">7:30 AM – 10:00 AM</span>
+            </div>
+            <div class="rounded-2xl bg-terracotta border border-yellow-300/40 px-4 py-3">
+              <span class="text-yellow-100 font-bold block">Lunch (Ready for packing from 8:00 AM Mon–Sat)</span>
+              <span class="text-white font-semibold text-base">12:00 PM – 2:30 PM (Dining)</span>
+            </div>
+            <div class="rounded-2xl bg-white/10 border border-white/15 px-4 py-3">
+              <span class="text-yellow-300 font-bold block">Dinner Timing</span>
+              <span class="text-white font-semibold text-base">7:30 PM – 10:00 PM</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Full 7-Day Weekly Meal Cards -->
+        <div id="mealDisplay" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-5">
+          <!-- Populated dynamically via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- AROUND US SECTION -->
+    <section id="landmarks" class="py-14 sm:py-18 px-4 sm:px-8 bg-ivoryBg border-b border-warmBorder">
+      <div class="max-w-6xl mx-auto">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-terracotta">Neighborhood &amp; Connectivity</span>
+            <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-emeraldDeep mt-1">Around Us in Madhapur</h2>
+            <p class="text-slate-600 text-sm sm:text-base mt-2 max-w-2xl">
+              Located in Ayyappa Society Main Road—a short commute to Metro stations, HITEC City offices, hospitals, and shopping malls.
+            </p>
+          </div>
+
+          <!-- Landmark Category Filters -->
+          <div class="flex flex-wrap gap-2" id="landmarkFilters">
+            <button type="button" data-cat="all" class="lm-filter px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-emeraldDeep text-white transition cursor-pointer">All (11)</button>
+            <button type="button" data-cat="transit" class="lm-filter px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white border border-warmBorder text-slate-700 hover:border-emeraldDeep transition cursor-pointer">Metro &amp; Transit</button>
+            <button type="button" data-cat="malls" class="lm-filter px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white border border-warmBorder text-slate-700 hover:border-emeraldDeep transition cursor-pointer">Malls</button>
+            <button type="button" data-cat="hospitals" class="lm-filter px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white border border-warmBorder text-slate-700 hover:border-emeraldDeep transition cursor-pointer">Hospitals</button>
+          </div>
+        </div>
+
+        <div id="landmarksGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          <!-- Populated dynamically via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- DEPOSIT, ELECTRICITY & STAY FAQS SECTION -->
+    <section id="faqs" class="py-14 sm:py-18 px-4 sm:px-8 bg-ivoryBg border-b border-warmBorder">
+      <div class="max-w-6xl mx-auto">
+        <div class="mb-8">
+          <span class="text-xs font-bold uppercase tracking-widest text-terracotta">Clear Stay Terms</span>
+          <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-emeraldDeep mt-1">Deposit, AC Electricity &amp; Stay FAQs</h2>
+          <p class="text-slate-600 text-sm sm:text-base mt-2 max-w-2xl">
+            Straightforward details on security deposit, refund upon vacating, and AC electricity usage.
+          </p>
+        </div>
+
+        <div class="space-y-3.5 max-w-4xl">
+          <div class="rounded-2xl bg-white border border-warmBorder overflow-hidden">
+            <button type="button" class="faq-toggle w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-display font-bold text-sm sm:text-base text-emeraldDeep cursor-pointer">
+              <span>What is the deposit and refundable amount for Non-AC rooms?</span>
+              <i data-lucide="chevron-down" class="w-4 h-4 text-terracotta shrink-0 transition-transform duration-200"></i>
+            </button>
+            <div class="px-5 pb-4 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-warmBorder/60 pt-3">
+              For <strong>Non-AC rooms</strong>, the deposit is <strong>₹4,000</strong> and the refundable amount is <strong>₹3,000</strong>, which is refundable only when vacating.
+            </div>
+          </div>
+
+          <div class="rounded-2xl bg-white border border-warmBorder overflow-hidden">
+            <button type="button" class="faq-toggle w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-display font-bold text-sm sm:text-base text-emeraldDeep cursor-pointer">
+              <span>What is the deposit, refundable amount, and electricity rule for AC rooms?</span>
+              <i data-lucide="chevron-down" class="w-4 h-4 text-terracotta shrink-0 transition-transform duration-200"></i>
+            </button>
+            <div class="px-5 pb-4 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-warmBorder/60 pt-3">
+              For <strong>AC rooms</strong>, the deposit is <strong>₹5,000</strong> and the refundable amount is <strong>₹3,500</strong> (refundable only when vacating). In addition, <strong>extra electricity charges</strong> apply for AC rooms.
+            </div>
+          </div>
+
+          <div class="rounded-2xl bg-white border border-warmBorder overflow-hidden">
+            <button type="button" class="faq-toggle w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-display font-bold text-sm sm:text-base text-emeraldDeep cursor-pointer">
+              <span>When is lunch ready for packing and what are the food timings?</span>
+              <i data-lucide="chevron-down" class="w-4 h-4 text-terracotta shrink-0 transition-transform duration-200"></i>
+            </button>
+            <div class="px-5 pb-4 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-warmBorder/60 pt-3">
+              <strong>Lunch is ready for packing from 8:00 AM (Monday–Saturday)</strong> for early office commuters. Dining hall timings are Breakfast (7:30 AM – 10:00 AM), Lunch (12:00 PM – 2:30 PM), and Dinner (7:30 PM – 10:00 PM).
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT US SECTION (Address + Contact Details + Map ONLY) -->
+    <section id="contact-us" class="py-14 sm:py-18 px-4 sm:px-8 bg-white">
+      <div class="max-w-6xl mx-auto">
+        <div class="mb-10">
+          <span class="text-xs font-bold uppercase tracking-widest text-terracotta">Reach Us Directly</span>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-emeraldDeep mt-1">Contact Us</h2>
+          <p class="text-slate-600 text-sm sm:text-base mt-2 max-w-2xl">
+            Call or message us on WhatsApp to ask about current bed availability, or visit our address in Ayyappa Society, Madhapur using the map below.
+          </p>
+        </div>
+
+        <div class="rounded-3xl bg-ivoryBg border border-warmBorder shadow-soft overflow-hidden grid grid-cols-1 lg:grid-cols-12">
+          <!-- Left Column: Address & Contact Details -->
+          <div class="lg:col-span-5 p-6 sm:p-8 flex flex-col justify-between bg-emeraldDeep text-white space-y-7">
+            <div class="space-y-6">
+              <div>
+                <h3 class="font-display font-bold text-2xl text-white">Hari Nivas Men's PG &amp; Hostel</h3>
+                <p class="text-xs text-yellow-300 font-semibold mt-1">Madhapur • HITEC City • Hyderabad</p>
+              </div>
+
+              <!-- Address -->
+              <div class="flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-white/10 border border-white/15 text-yellow-300 flex items-center justify-center shrink-0 mt-0.5">
+                  <i data-lucide="map-pin" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <span class="text-xs font-bold uppercase tracking-wider text-yellow-300 block mb-1">Address</span>
+                  <p class="text-emerald-50 text-sm leading-relaxed">
+                    Plot No: 49, Ayyappa Society Main Rd,<br />
+                    Beside OYO Town House, Survey of India Colony,<br />
+                    Siddhi Vinayak Nagar, Madhapur,<br />
+                    Hyderabad, Telangana 500081
+                  </p>
+                </div>
+              </div>
+
+              <!-- Contact Details -->
+              <div class="flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-white/10 border border-white/15 text-yellow-300 flex items-center justify-center shrink-0 mt-0.5">
+                  <i data-lucide="phone-call" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <span class="text-xs font-bold uppercase tracking-wider text-yellow-300 block mb-1">Contact Details</span>
+                  <a href="tel:09992377758" class="text-xl font-display font-extrabold text-white hover:text-yellow-300 transition block">
+                    09992377758
+                  </a>
+                  <a href="https://wa.me/919992377758" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-emerald-200 hover:text-white inline-flex items-center gap-1.5 mt-1.5">
+                    <i data-lucide="message-circle" class="w-3.5 h-3.5 text-emerald-400"></i>
+                    <span>WhatsApp: +91 99923 77758</span>
+                  </a>
+                </div>
+              </div>
+
+              <!-- Visiting Timings -->
+              <div class="flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-white/10 border border-white/15 text-yellow-300 flex items-center justify-center shrink-0 mt-0.5">
+                  <i data-lucide="clock" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <span class="text-xs font-bold uppercase tracking-wider text-yellow-300 block mb-1">Timings</span>
+                  <p class="text-emerald-50 text-sm">
+                    Open Daily: 24HRS
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Copy Address & Directions -->
+            <div class="pt-4 border-t border-white/15 flex flex-wrap gap-3">
+              <a href="https://maps.app.goo.gl/hQZS7caVrqDRtGVe8" target="_blank" rel="noopener noreferrer" class="flex-1 inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-terracotta hover:bg-terracottaHover text-white font-bold text-xs sm:text-sm transition">
+                <i data-lucide="navigation" class="w-4 h-4"></i>
+                <span>Get Directions</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Column: Google Map -->
+          <div class="lg:col-span-7 min-h-[360px] sm:min-h-[430px] bg-slate-200">
+            <iframe
+              title="Hari Nivas Men's PG & Hostel Map - Madhapur, Hyderabad"
+              src="https://www.google.com/maps?q=Plot+No+49,+Ayyappa+Society+Main+Rd,+Siddhi+Vinayak+Nagar,+Madhapur,+Hyderabad,+Telangana+500081&output=embed"
+              class="w-full h-full min-h-[360px] sm:min-h-[430px] border-0"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-emeraldDark text-emerald-100 border-t border-emeraldLight/30 mt-auto">
+      <div class="max-w-6xl mx-auto px-4 sm:px-8 py-12">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
+          <!-- Brand Emblem & Description -->
+          <div class="md:col-span-5 space-y-4">
+            <a href="#overview" class="inline-flex items-center gap-3.5">
+              <div class=" bg-black border border-amber-500/40 rounded-lg p-2.5 mb-3 flex items-center justify-center shadow-sm group-hover:border-amber-500/80 transition-colors">
+          <img src="logo.jpeg" alt="Vishnu Nivas Men's PG &amp; Hostel" width="160" height="64" onerror="this.parentElement.style.display='none'" class="h-12 w-auto object-contain rounded">
+        </div>
+              <div>
+                <span class="font-display font-extrabold text-lg text-yellow-400 block leading-tight">HARI NIVAS</span>
+                <span class="text-xs text-emerald-200 font-semibold">Men's PG &amp; Hostel • Madhapur</span>
+              </div>
+            </a>
+            <p class="text-sm text-emerald-200/90 leading-relaxed">
+              Homely men's PG accommodation in Ayyappa Society, Madhapur with 24/7 power backup, high-speed Wi-Fi, 3-time South Indian meals, and lunch ready for packing from 8:00 AM (Mon–Sat).
+            </p>
+          </div>
+
+          <!-- Quick Navigation -->
+          <div class="md:col-span-3 space-y-2.5">
+            <h4 class="font-display font-bold text-sm text-white uppercase tracking-wider">Navigation</h4>
+            <ul class="space-y-2 text-sm">
+              <li><a href="#overview" class="hover:text-yellow-300 transition">Overview</a></li>
+              <li><a href="#rooms" class="hover:text-yellow-300 transition">Rooms &amp; Tariff</a></li>
+              <li><a href="#amenities" class="hover:text-yellow-300 transition">Amenities</a></li>
+              <li><a href="#food-menu" class="hover:text-yellow-300 transition">Weekly Food Menu</a></li>
+              <li><a href="#landmarks" class="hover:text-yellow-300 transition">Around Us</a></li>
+              <li><a href="#faqs" class="hover:text-yellow-300 transition">Deposit &amp; FAQs</a></li>
+              <li><a href="#contact-us" class="hover:text-yellow-300 transition">Contact Us</a></li>
+            </ul>
+          </div>
+
+          <!-- Contact & Address -->
+          <div class="md:col-span-4 space-y-2.5">
+            <h4 class="font-display font-bold text-sm text-white uppercase tracking-wider">Address &amp; Phone</h4>
+            <p class="text-sm text-emerald-200/90 leading-relaxed">
+              Plot No: 49, Ayyappa Society Main Rd, beside OYO Town House, Madhapur, Hyderabad, Telangana 500081
+            </p>
+            <div class="pt-1 space-y-1.5">
+              <a href="tel:09992377758" class="inline-flex items-center gap-2 text-sm font-bold text-yellow-300 hover:text-yellow-200 transition">
+                <i data-lucide="phone" class="w-4 h-4"></i>
+                <span>09992377758</span>
+              </a>
+              <br />
+              <a href="https://wa.me/919992377758" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm font-semibold text-emerald-200 hover:text-white transition">
+                <i data-lucide="message-circle" class="w-4 h-4 text-emerald-400"></i>
+                <span>WhatsApp: +91 99923 77758</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-10 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-emerald-300/80">
+          <p>&copy; 2026 Hari Nivas Men's PG &amp; Hostel, Madhapur, Hyderabad. All rights reserved.</p>
+          <p><div>
+  Designed &amp; Developed by
+  <a href="https://www.instagram.com/creative_gauge/" target="_blank" rel="noopener noreferrer" class="inline-block ml-1 px-2.5 py-0.5 rounded-md bg-terracotta-tint border border-terracotta/25 text-terracotta-dark font-semibold tracking-wide hover:opacity-80 transition-opacity">
+    Creative Gauge
+  </a>
+</div></p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- ROOM PHOTO LIGHTBOX MODAL -->
+  <div id="photoLightbox" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/85 backdrop-blur-sm p-4">
+    <div class="max-w-3xl w-full bg-emeraldDark rounded-3xl overflow-hidden border border-white/15 shadow-2xl relative">
+      <div class="flex items-center justify-between px-5 py-3.5 bg-emeraldDeep text-white border-b border-white/10">
+        <div>
+          <h4 id="lightboxTitle" class="font-display font-bold text-base sm:text-lg">Room Preview</h4>
+          <p id="lightboxCaption" class="text-xs text-emerald-200">Representative room photo • Hari Nivas Men's PG &amp; Hostel</p>
+        </div>
+        <button type="button" onclick="closeLightbox()" class="p-2 rounded-full bg-white/10 hover:bg-white/20 text-white cursor-pointer" aria-label="Close photo preview">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <div class="relative bg-black flex items-center justify-center min-h-[280px] sm:min-h-[420px]">
+        <img id="lightboxImg" src="" alt="Representative room preview" class="max-h-[70vh] w-auto object-contain" />
+        <button type="button" onclick="stepLightbox(-1)" class="absolute left-3 p-2.5 rounded-full bg-black/60 hover:bg-terracotta text-white transition cursor-pointer" aria-label="Previous photo">
+          <i data-lucide="chevron-left" class="w-5 h-5"></i>
+        </button>
+        <button type="button" onclick="stepLightbox(1)" class="absolute right-3 p-2.5 rounded-full bg-black/60 hover:bg-terracotta text-white transition cursor-pointer" aria-label="Next photo">
+          <i data-lucide="chevron-right" class="w-5 h-5"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- JAVASCRIPT APPLICATION LOGIC -->
+  <script>
+    // Representative Room Photos by Sharing Category
+    const defaultRoomGalleries = {
+      'single': [
+        {
+          url: 'https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=800&q=80',
+          label: 'Representative Single Room • Bed & Wardrobe'
+        },
+        {
+          url: 'https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&w=800&q=80',
+          label: 'Representative Study Desk & Lighting'
+        }
+      ],
+      'two': [
+        {
+          url: 'https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=800&q=80',
+          label: 'Representative 2-Sharing Twin Room'
+        },
+        {
+          url: 'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=800&q=80',
+          label: 'Representative Lockers & Ventilation'
+        }
+      ],
+      'three': [
+        {
+          url: 'https://images.unsplash.com/photo-1555854877-bab0e564b8d5?auto=format&fit=crop&w=800&q=80',
+          label: 'Representative 3-Sharing Room • Cots & Mattresses'
+        },
+        {
+          url: 'https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=800&q=80',
+          label: 'Representative Clean Living Space'
+        }
+      ],
+      'four': [
+        {
+          url: 'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=800&q=80',
+          label: 'Representative 4-Sharing Spacious Room'
+        },
+        {
+          url: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=800&q=80',
+          label: 'Representative Attached Western Washroom'
+        }
+      ]
+    };
+
+    function getRoomGallery(galleryKey) {
+      return defaultRoomGalleries[galleryKey] || defaultRoomGalleries['three'];
+    }
+
+    const roomSlideIndex = {};
+
+    // Room Data (Non-AC, AC, Daily Stay)
+    const roomPlans = {
+      'non-ac': [
+        {
+          id: 'nonac-4',
+          galleryKey: 'four',
+          title: '4-Sharing Non-AC',
+          tag: 'Economical',
+          price: '₹6,500',
+          period: '/ month',
+          billingLine: 'Deposit: ₹4,000 • Refundable: ₹3,000 (only when vacating)',
+          desc: 'Well-ventilated 4-sharing room with individual cots, mattresses, and personal lockable cupboards.',
+          features: ['3-Time Homely Food + Lunch ready for packing from 8:00 AM', '24/7 Power Backup & High-Speed Wi-Fi', 'Deposit ₹4,000 • ₹3,000 refundable only when vacating', 'Attached Western Washroom & Regular Housekeeping'],
+          highlight: false
+        },
+        {
+          id: 'nonac-3',
+          galleryKey: 'three',
+          title: '3-Sharing Non-AC',
+          tag: 'Most Chosen',
+          price: '₹7,500',
+          period: '/ month',
+          billingLine: 'Deposit: ₹4,000 • Refundable: ₹3,000 (only when vacating)',
+          desc: 'Comfortable 3-sharing layout ideal for working professionals and students in Madhapur.',
+          features: ['3-Time Homely Food + Lunch ready for packing from 8:00 AM', '24/7 Power Backup & High-Speed Wi-Fi', 'Deposit ₹4,000 • ₹3,000 refundable only when vacating', 'Personal Wardrobe & Study/Laptop Space'],
+          highlight: true
+        },
+        {
+          id: 'nonac-2',
+          galleryKey: 'two',
+          title: '2-Sharing Non-AC',
+          tag: 'Spacious Twin',
+          price: '₹9,500',
+          period: '/ month',
+          billingLine: 'Deposit: ₹4,000 • Refundable: ₹3,000 (only when vacating)',
+          desc: 'Extra breathing room with two occupants—well suited for hybrid workdays.',
+          features: ['3-Time Homely Food + Lunch ready for packing from 8:00 AM', '24/7 Power Backup & High-Speed Wi-Fi', 'Deposit ₹4,000 • ₹3,000 refundable only when vacating', 'Large Individual Wardrobe & Table'],
+          highlight: false
+        },
+        {
+          id: 'nonac-1',
+          galleryKey: 'single',
+          title: 'Single Private Non-AC',
+          tag: 'Private Room',
+          price: '₹15,000',
+          period: '/ month',
+          billingLine: 'Deposit: ₹4,000 • Refundable: ₹3,000 (only when vacating)',
+          desc: 'Complete privacy in a single room with all daily meals and hostel services included.',
+          features: ['3-Time Homely Food + Lunch ready for packing from 8:00 AM', '24/7 Power Backup & High-Speed Wi-Fi', 'Deposit ₹4,000 • ₹3,000 refundable only when vacating', 'Private Attached Washroom, Chair & Table'],
+          highlight: false
+        }
+      ],
+      'ac': [
+        {
+          id: 'ac-4',
+          galleryKey: 'four',
+          title: '4-Sharing AC',
+          tag: 'Cool & Budget',
+          price: '₹8,000',
+          period: '/ month',
+          billingLine: 'Deposit: ₹5,000 • Refundable: ₹3,500 (only when vacating) + Extra AC electricity',
+          desc: 'Air-conditioned 4-sharing room with individual cots, fresh linens, and personal lockers.',
+          features: ['Deposit ₹5,000 • ₹3,500 refundable only when vacating', 'Extra electricity charges apply for AC rooms', '3-Time Homely Food + Lunch ready for packing from 8:00 AM', '24/7 Power Backup, Wi-Fi & Attached Washroom'],
+          highlight: false
+        },
+        {
+          id: 'ac-3',
+          galleryKey: 'three',
+          title: '3-Sharing AC',
+          tag: 'Popular AC',
+          price: '₹9,000',
+          period: '/ month',
+          billingLine: 'Deposit: ₹5,000 • Refundable: ₹3,500 (only when vacating) + Extra AC electricity',
+          desc: 'Preferred AC sharing room for IT professionals commuting to HITEC City & Madhapur.',
+          features: ['Deposit ₹5,000 • ₹3,500 refundable only when vacating', 'Extra electricity charges apply for AC rooms', '3-Time Homely Food + Lunch ready for packing from 8:00 AM', '24/7 Power Backup, Wi-Fi & Personal Wardrobe'],
+          highlight: true
+        },
+        {
+          id: 'ac-2',
+          galleryKey: 'two',
+          title: '2-Sharing AC',
+          tag: 'Twin AC',
+          price: '₹11,500',
+          period: '/ month',
+          billingLine: 'Deposit: ₹5,000 • Refundable: ₹3,500 (only when vacating) + Extra AC electricity',
+          desc: 'Quiet, roomy twin-sharing air-conditioned room with dedicated storage.',
+          features: ['Deposit ₹5,000 • ₹3,500 refundable only when vacating', 'Extra electricity charges apply for AC rooms', '3-Time Homely Food + Lunch ready for packing from 8:00 AM', '24/7 Power Backup, Wi-Fi & Dedicated Work Desk'],
+          highlight: false
+        },
+        {
+          id: 'ac-1',
+          galleryKey: 'single',
+          title: 'Single Private AC',
+          tag: 'Private AC',
+          price: '₹18,000',
+          period: '/ month',
+          billingLine: 'Deposit: ₹5,000 • Refundable: ₹3,500 (only when vacating) + Extra AC electricity',
+          desc: 'Private air-conditioned single room with attached bathroom and all-inclusive meals.',
+          features: ['Deposit ₹5,000 • ₹3,500 refundable only when vacating', 'Extra electricity charges apply for AC rooms', '3-Time Homely Food + Lunch ready for packing from 8:00 AM', '24/7 Power Backup, Wi-Fi & Private Washroom'],
+          highlight: false
+        }
+      ],
+      'daily': [
+        {
+          id: 'daily-nonac',
+          galleryKey: 'three',
+          title: 'Daily Sharing Bed (Non-AC)',
+          tag: 'Short Stay',
+          price: '₹400',
+          period: '/ day',
+          desc: 'Convenient per-day stay for interviews, training sessions, or short visits to Madhapur.',
+          features: ['Includes Breakfast, Lunch & Dinner', '24/7 Power Backup & High-Speed Wi-Fi', 'Fresh Bed Linen & Attached Washroom', 'Walk-In Check-In (Subject to Availability)'],
+          highlight: false
+        },
+        {
+          id: 'daily-ac',
+          galleryKey: 'two',
+          title: 'Daily Sharing Bed (AC)',
+          tag: 'AC Short Stay',
+          price: '₹500',
+          period: '/ day',
+          desc: 'Air-conditioned daily stay with 3-time homely meals included.',
+          features: ['AC Comfort + 24/7 Power Backup', 'Includes Breakfast, Lunch & Dinner', 'Lunch ready for packing from 8:00 AM (Mon–Sat)', 'High-Speed Wi-Fi & 24/7 Hot Water'],
+          highlight: true
+        },
+        {
+          id: 'daily-weekly',
+          galleryKey: 'four',
+          title: 'Weekly Stay (7 Days)',
+          tag: '1-Week Stay',
+          price: '₹2,600',
+          period: '/ week',
+          desc: 'Simple 7-day stay package for onboarding weeks or short project visits.',
+          features: ['All 3 Meals + 8:00 AM Lunch Packing Included', '24/7 Power Backup & Fiber Wi-Fi', 'Regular Housekeeping & RO Water', 'Flexible Duration'],
+          highlight: false
+        },
+        {
+          id: 'daily-single',
+          galleryKey: 'single',
+          title: 'Private Single Room (Daily)',
+          tag: 'Private Daily',
+          price: '₹900',
+          period: '/ day',
+          desc: 'Private single room for guests needing quiet personal space during short trips.',
+          features: ['Private Room + Attached Washroom', 'All 3 Homely Meals Included', '24/7 Power Backup & Wi-Fi', 'Easy Check-In Support'],
+          highlight: false
+        }
+      ]
+    };
+
+    // Full 7-Day Weekly Menu Data
+    const weeklyMenu = {
+      Monday: {
+        tag: 'Homely Classic',
+        breakfast: 'Idli, Vada (Limited), Chutney (or) Upma, Pesarattu',
+        lunch: 'Rice, Akukura Pappu, Fry, Veg Pulusu Curry, Buttermilk, Pickle',
+        lunchNote: 'Lunch is ready for packing from 8:00 AM (Dining: 12:00 PM – 2:30 PM)',
+        dinner: 'Rice, Chapathi (Limited), Masala Curry, Sambar, Buttermilk'
+      },
+      Tuesday: {
+        tag: 'Egg & Veg Special',
+        breakfast: 'Uttapam (Limited), Uggani, Chutney',
+        lunch: 'Rice, Tomato Pappu, Veg Gravy Curry, Roti Pachadi, Rasam, Pickle, Buttermilk',
+        lunchNote: 'Lunch is ready for packing from 8:00 AM (Dining: 12:00 PM – 2:30 PM)',
+        dinner: 'Rice, Chapathi (Limited), Egg Bhurji (Limited), Pulimakhan or Bondhi (Only Vegetarians), Sambar, Buttermilk'
+      },
+      Wednesday: {
+        tag: 'Midweek Special',
+        breakfast: 'Puri (Limited), Upma, Chutney',
+        lunch: 'Rice, Oil Fry, Veg Gravy Curry, Rasam, Buttermilk, Pickle',
+        lunchNote: 'Lunch is ready for packing from 8:00 AM (Dining: 12:00 PM – 2:30 PM)',
+        dinner: 'Rice, Ragi Mudda, Chicken Curry or Fish Curry (Limited), Paneer Curry or Mushroom Curry (Only Vegetarians), Rasam, Buttermilk'
+      },
+      Thursday: {
+        tag: 'Traditional Andhra',
+        breakfast: 'Dosa (Limited), Idli, Chutney',
+        lunch: 'Rice, Tomato Pappu, Oil Fry, Veg Pulusu Curry, Buttermilk, Pickle',
+        lunchNote: 'Lunch is ready for packing from 8:00 AM (Dining: 12:00 PM – 2:30 PM)',
+        dinner: 'Rice, Chapathi (Limited), Masala Curry, Sambar, Buttermilk'
+      },
+      Friday: {
+        tag: 'Fried Rice Night',
+        breakfast: 'Special Rice, Boiled Egg (1), Raita, Pickle',
+        lunch: 'Rice, Sorakaya Pappu, Veg Gravy Curry, Roti Pachadi, Rasam, Pickle, Buttermilk',
+        lunchNote: 'Lunch is ready for packing from 8:00 AM (Dining: 12:00 PM – 2:30 PM)',
+        dinner: 'Egg Fried Rice, Paneer Fried Rice (Only Vegetarian), Veg Soup, Tomato Sauce, Raitha'
+      },
+      Saturday: {
+        tag: 'Weekend Start',
+        breakfast: 'Mysore Bonda (Limited), Idli, Chutney, Sambar',
+        lunch: 'Rice, Tomato Pappu, Oil Fry, Veg Pulusu Curry, Rasam, Pickle, Buttermilk',
+        lunchNote: 'Lunch is ready for packing from 8:00 AM (Dining: 12:00 PM – 2:30 PM)',
+        dinner: 'Rice, Chapathi (Limited), Masala Curry, Sambar, Buttermilk'
+      },
+      Sunday: {
+        tag: 'Sunday Biryani Feast',
+        breakfast: 'Any Upma, Chutney',
+        lunch: 'Dum Biryani or Fry Piece (Chicken Limited) Biryani, Bagara Rice, Paneer-Curry (Limited) (Only Vegetarian), Soup, Raitha',
+        lunchNote: 'Served Hot in Dining Hall (12:00 PM to 2:30 PM)',
+        dinner: 'Rice, Tomato Chutney, Sambar, Papad or Onion Pakodi (Limited), Buttermilk'
+      }
+    };
+
+    // Proximity Landmarks Data
+    const landmarksData = [
+      { name: 'Sravani Hospital', distance: '~1.5 km', category: 'hospitals', icon: 'heart-pulse' },
+      { name: 'Hitech City Metro Station', distance: '2 km', category: 'transit', icon: 'train-front' },
+      { name: 'Durgam Cheruvu Metro Station', distance: '2.4 km', category: 'transit', icon: 'train-front' },
+      { name: 'Yashoda Hospitals', distance: '2.7 km', category: 'hospitals', icon: 'hospital' },
+      { name: 'Madhapur Metro Station', distance: '2.8 km', category: 'transit', icon: 'train-front' },
+      { name: 'E-Galleria Mall', distance: '~3 km', category: 'malls', icon: 'shopping-bag' },
+      { name: 'Sindhu Hospital', distance: '3.1 km', category: 'hospitals', icon: 'heart-pulse' },
+      { name: 'AMB Mall', distance: '4.2 km', category: 'malls', icon: 'shopping-bag' },
+      { name: 'Inorbit Mall', distance: '4.7 km', category: 'malls', icon: 'shopping-bag' },
+      { name: 'Hitech City MMTS Railway Station', distance: '~5 km', category: 'transit', icon: 'train' },
+      { name: 'Rajiv Gandhi International Airport', distance: '~39 km', category: 'transit', icon: 'plane' }
+    ];
+
+    let activePlanKey = 'non-ac';
+
+    // Render Rooms (Direct WhatsApp / Call Inquiry, Representative Photo Carousel)
+    function renderRooms(planKey) {
+      activePlanKey = planKey;
+      const grid = document.getElementById('roomsGrid');
+      const items = roomPlans[planKey];
+
+      grid.innerHTML = items.map(room => {
+        const gallery = getRoomGallery(room.galleryKey);
+        const currentIdx = (roomSlideIndex[room.id] || 0) % gallery.length;
+        const activePhoto = gallery[currentIdx];
+        const waText = encodeURIComponent(`Hi Hari Nivas Men's PG, I would like to check availability for ${room.title} (${room.price}${room.period}).`);
+
+        return `
+        <div class="warm-card rounded-3xl overflow-hidden flex flex-col justify-between ${room.highlight ? 'bg-emeraldDeep text-white border-2 border-terracotta shadow-soft' : 'bg-ivoryBg text-slate-800 border border-warmBorder'}">
+          <div>
+            <!-- Room Photo Header -->
+            <div class="relative h-52 w-full bg-emeraldDark overflow-hidden group">
+              <img
+                src="${activePhoto.url}"
+                alt="${room.title} - ${activePhoto.label}"
+                onerror="this.src='https://placehold.co/600x400/0F3D3E/FACC15?text=${encodeURIComponent(room.title)}'"
+                onclick="openLightbox('${room.galleryKey}', ${currentIdx}, '${room.title}')"
+                class="w-full h-full object-cover cursor-zoom-in group-hover:scale-105 transition duration-500"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-black/20 pointer-events-none"></div>
+
+              <!-- Top Tag -->
+              <div class="absolute top-3 left-3">
+                <span class="px-3 py-1 rounded-full text-[11px] font-bold shadow ${room.highlight ? 'bg-terracotta text-white' : 'bg-white/95 text-emeraldDeep'}">
+                  ${room.tag}
+                </span>
+              </div>
+
+              <!-- Prev / Next Slide Buttons -->
+              ${gallery.length > 1 ? `
+                <button type="button" onclick="changeRoomSlide('${room.id}', '${room.galleryKey}', -1)" class="absolute left-2.5 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-black/55 hover:bg-terracotta text-white flex items-center justify-center transition cursor-pointer" aria-label="Previous room photo">
+                  <i data-lucide="chevron-left" class="w-4 h-4"></i>
+                </button>
+                <button type="button" onclick="changeRoomSlide('${room.id}', '${room.galleryKey}', 1)" class="absolute right-2.5 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-black/55 hover:bg-terracotta text-white flex items-center justify-center transition cursor-pointer" aria-label="Next room photo">
+                  <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                </button>
+              ` : ''}
+
+              <!-- Bottom Caption -->
+              <div class="absolute bottom-2.5 inset-x-3.5 flex items-center justify-between gap-2 text-[11px] text-white">
+                <span class="truncate font-medium opacity-95">${activePhoto.label}</span>
+                <span class="px-2 py-0.5 rounded-md bg-black/65 font-bold shrink-0">${currentIdx + 1}/${gallery.length}</span>
+              </div>
+            </div>
+
+            <!-- Room Details -->
+            <div class="p-5 sm:p-6">
+              <div class="flex flex-wrap items-baseline justify-between gap-2">
+                <h3 class="font-display font-bold text-xl ${room.highlight ? 'text-white' : 'text-emeraldDeep'}">${room.title}</h3>
+                <div class="flex items-baseline gap-1">
+                  <span class="font-display font-extrabold text-2xl sm:text-3xl ${room.highlight ? 'text-yellow-300' : 'text-terracotta'}">${room.price}</span>
+                  <span class="text-xs font-medium ${room.highlight ? 'text-emerald-200' : 'text-slate-500'}">${room.period}</span>
+                </div>
+              </div>
+
+              <p class="text-xs sm:text-sm mt-2 leading-relaxed ${room.highlight ? 'text-emerald-100/90' : 'text-slate-600'}">
+                ${room.desc}
+              </p>
+
+              ${room.billingLine ? `
+                <p class="mt-2.5 text-xs font-bold leading-snug ${room.highlight ? 'text-yellow-300' : 'text-emeraldDeep'}">
+                  ${room.billingLine}
+                </p>
+              ` : ''}
+
+              <ul class="mt-3.5 pt-3.5 border-t ${room.highlight ? 'border-white/15' : 'border-warmBorder'} space-y-2">
+              </ul>
+            </div>
+          </div>
+
+          <!-- Direct WhatsApp & Call Actions (No "Book Visit" button) -->
+          <div class="px-5 pb-5 sm:px-6 sm:pb-6 flex items-center gap-2.5">
+            <a href="https://wa.me/919992377758?text=${waText}" target="_blank" rel="noopener noreferrer" class="flex-1 py-3 px-4 rounded-xl font-bold text-xs sm:text-sm transition flex items-center justify-center gap-2 ${room.highlight ? 'bg-[#16A34A] hover:bg-[#15803D] text-white' : 'bg-emeraldDeep hover:bg-emeraldDark text-white'}">
+              <i data-lucide="message-circle" class="w-4 h-4"></i>
+              <span>Ask on WhatsApp</span>
+            </a>
+            <a href="tel:09992377758" class="py-3 px-3.5 rounded-xl font-bold text-xs sm:text-sm transition flex items-center justify-center ${room.highlight ? 'bg-white/15 hover:bg-white/25 text-white' : 'bg-white border border-warmBorder hover:border-emeraldDeep text-emeraldDeep'}" aria-label="Call 09992377758">
+              <i data-lucide="phone" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+      `;
+      }).join('');
+      lucide.createIcons();
+    }
+
+    function changeRoomSlide(roomId, galleryKey, delta) {
+      const gallery = getRoomGallery(galleryKey);
+      const current = roomSlideIndex[roomId] || 0;
+      roomSlideIndex[roomId] = (current + delta + gallery.length) % gallery.length;
+      renderRooms(activePlanKey);
+    }
+
+    // Lightbox Controls
+    let lightboxGallery = [];
+    let lightboxIdx = 0;
+
+    function openLightbox(galleryKey, idx, title) {
+      lightboxGallery = getRoomGallery(galleryKey);
+      lightboxIdx = idx;
+      document.getElementById('lightboxTitle').textContent = title;
+      updateLightboxImage();
+      const box = document.getElementById('photoLightbox');
+      box.classList.remove('hidden');
+      box.classList.add('flex');
+    }
+
+    function updateLightboxImage() {
+      if (!lightboxGallery.length) return;
+      const item = lightboxGallery[lightboxIdx];
+      document.getElementById('lightboxImg').src = item.url;
+      document.getElementById('lightboxCaption').textContent = `${item.label} (${lightboxIdx + 1} of ${lightboxGallery.length})`;
+    }
+
+    function stepLightbox(delta) {
+      if (!lightboxGallery.length) return;
+      lightboxIdx = (lightboxIdx + delta + lightboxGallery.length) % lightboxGallery.length;
+      updateLightboxImage();
+    }
+
+    function closeLightbox() {
+      const box = document.getElementById('photoLightbox');
+      box.classList.add('hidden');
+      box.classList.remove('flex');
+    }
+
+    // Render Full 7-Day Weekly Food Menu
+    function renderFullWeekMenu() {
+      const mealDisplay = document.getElementById('mealDisplay');
+      const orderedDays = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
+
+      mealDisplay.innerHTML = orderedDays.map(day => {
+        const m = weeklyMenu[day];
+        const isSunday = day === 'Sunday';
+        return `
+          <div class="rounded-3xl p-5 sm:p-6 border ${isSunday ? 'bg-emeraldDeep text-white border-terracotta shadow-soft' : 'bg-ivoryBg text-slate-800 border-warmBorder'} flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 pb-3 mb-3 border-b ${isSunday ? 'border-white/15' : 'border-warmBorder'}">
+                <h3 class="font-display font-extrabold text-lg ${isSunday ? 'text-yellow-300' : 'text-emeraldDeep'}">${day}</h3>
+                <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold ${isSunday ? 'bg-terracotta text-white' : 'bg-emeraldDeep/10 text-emeraldDeep'}">${m.tag}</span>
+              </div>
+              <div class="space-y-3 text-xs sm:text-sm">
+                <div>
+                  <span class="font-bold uppercase tracking-wider text-[11px] block ${isSunday ? 'text-yellow-300' : 'text-terracotta'}">Breakfast (7:30–10:00 AM)</span>
+                  <p class="mt-0.5 leading-relaxed ${isSunday ? 'text-emerald-50' : 'text-slate-700'}">${m.breakfast}</p>
+                </div>
+                <div>
+                  <span class="font-bold uppercase tracking-wider text-[11px] block ${isSunday ? 'text-yellow-300' : 'text-emeraldDeep'}">Lunch (12:00–2:30 PM)</span>
+                  <p class="mt-0.5 leading-relaxed ${isSunday ? 'text-emerald-50' : 'text-slate-700'}">${m.lunch}</p>
+                </div>
+                <div>
+                  <span class="font-bold uppercase tracking-wider text-[11px] block ${isSunday ? 'text-yellow-300' : 'text-terracotta'}">Dinner (7:30–10:00 PM)</span>
+                  <p class="mt-0.5 leading-relaxed ${isSunday ? 'text-emerald-50' : 'text-slate-700'}">${m.dinner}</p>
+                </div>
+              </div>
+            </div>
+            <div class="mt-4 pt-2.5 border-t ${isSunday ? 'border-white/15 text-yellow-200' : 'border-warmBorder text-emeraldDeep'} text-[11px] font-bold flex items-center gap-1.5">
+              <i data-lucide="briefcase" class="w-3.5 h-3.5 shrink-0"></i>
+              <span>${m.lunchNote}</span>
+            </div>
+          </div>
+        `;
+      }).join('');
+      lucide.createIcons();
+    }
+
+    // Render Proximity Landmarks
+    function renderLandmarks(category = 'all') {
+      const grid = document.getElementById('landmarksGrid');
+      const filtered = category === 'all'
+        ? landmarksData
+        : landmarksData.filter(item => item.category === category);
+
+      grid.innerHTML = filtered.map(lm => `
+        <div class="warm-card rounded-2xl p-4 bg-white border border-warmBorder flex items-center justify-between gap-3">
+          <div class="flex items-center gap-3">
+            <div class="w-9 h-9 rounded-xl bg-emeraldDeep/10 text-emeraldDeep flex items-center justify-center shrink-0">
+              <i data-lucide="${lm.icon}" class="w-4 h-4"></i>
+            </div>
+            <span class="font-bold text-sm text-emeraldDeep leading-snug">${lm.name}</span>
+          </div>
+          <span class="px-2.5 py-1 rounded-lg bg-amber-100 text-terracotta font-extrabold text-xs whitespace-nowrap">
+            ${lm.distance}
+          </span>
+        </div>
+      `).join('');
+      lucide.createIcons();
+    }
+
+    // Mobile Left Drawer Controls
+    function openLeftDrawer() {
+      const sidebar = document.getElementById('leftSidebar');
+      const backdrop = document.getElementById('leftDrawerBackdrop');
+      backdrop.classList.remove('hidden');
+      requestAnimationFrame(() => {
+        backdrop.classList.remove('opacity-0');
+        sidebar.classList.remove('-translate-x-full');
+      });
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeLeftDrawer() {
+      if (window.innerWidth >= 1024) return;
+      const sidebar = document.getElementById('leftSidebar');
+      const backdrop = document.getElementById('leftDrawerBackdrop');
+      backdrop.classList.add('opacity-0');
+      sidebar.classList.add('-translate-x-full');
+      setTimeout(() => {
+        backdrop.classList.add('hidden');
+      }, 300);
+      document.body.style.overflow = '';
+    }
+
+    // Copy Address Helper
+    function copyAddress() {
+      const address = "Hari Nivas Men's PG & Hostel, Plot No: 49, Ayyappa Society Main Rd, beside OYO Town House, Survey of India Colony, Siddhi Vinayak Nagar, Madhapur, Hyderabad, Telangana 500081";
+      const tempInput = document.createElement('textarea');
+      tempInput.value = address;
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      document.execCommand('copy');
+      document.body.removeChild(tempInput);
+
+      const btnText = document.getElementById('copyBtnText');
+      btnText.textContent = 'Copied!';
+      setTimeout(() => { btnText.textContent = 'Copy Address'; }, 2200);
+    }
+
+    // Scroll-Spy for Left Sticky Navigation Menu
+    function updateActiveNavOnScroll() {
+      const sections = ['overview', 'rooms', 'amenities', 'food-menu', 'landmarks', 'faqs', 'contact-us'];
+      const scrollPos = window.scrollY + 180;
+      let currentId = 'overview';
+
+      for (const id of sections) {
+        const el = document.getElementById(id);
+        if (el && el.offsetTop <= scrollPos) {
+          currentId = id;
+        }
+      }
+
+      document.querySelectorAll('.nav-item').forEach(link => {
+        if (link.dataset.nav === currentId) {
+          link.classList.add('active');
+        } else {
+          link.classList.remove('active');
+        }
+      });
+    }
+
+    // Initialize Event Listeners
+    document.addEventListener('DOMContentLoaded', () => {
+      lucide.createIcons();
+      renderRooms('non-ac');
+      renderFullWeekMenu();
+      renderLandmarks('all');
+      updateActiveNavOnScroll();
+
+      window.addEventListener('scroll', updateActiveNavOnScroll, { passive: true });
+
+      // Plan Switcher Buttons
+      document.querySelectorAll('.plan-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.plan-btn').forEach(b => {
+            b.classList.remove('bg-emeraldDeep', 'text-white', 'shadow');
+            b.classList.add('text-slate-600');
+          });
+          btn.classList.add('bg-emeraldDeep', 'text-white', 'shadow');
+          btn.classList.remove('text-slate-600');
+          renderRooms(btn.dataset.plan);
+        });
+      });
+
+      // Landmark Filter Buttons
+      document.querySelectorAll('.lm-filter').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.lm-filter').forEach(b => {
+            b.classList.remove('bg-emeraldDeep', 'text-white');
+            b.classList.add('bg-white', 'border', 'border-warmBorder', 'text-slate-700');
+          });
+          btn.classList.add('bg-emeraldDeep', 'text-white');
+          btn.classList.remove('bg-white', 'border', 'border-warmBorder', 'text-slate-700');
+          renderLandmarks(btn.dataset.cat);
+        });
+      });
+
+      // FAQ Accordion Toggle
+      document.querySelectorAll('.faq-toggle').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const answer = btn.nextElementSibling;
+          const icon = btn.querySelector('svg');
+          answer.classList.toggle('hidden');
+          if (icon) icon.classList.toggle('rotate-180');
+        });
+      });
+
+      // Close Lightbox on Outside Click or Escape Key
+      document.getElementById('photoLightbox').addEventListener('click', (e) => {
+        if (e.target.id === 'photoLightbox') closeLightbox();
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          closeLeftDrawer();
+          closeLightbox();
+        }
+      });
+    });
+  </script>
+</body>
+</html>
